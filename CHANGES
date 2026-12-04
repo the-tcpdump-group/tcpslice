@@ -1,4 +1,5 @@
 v1.10 ...
+- Improve assorted aspects of "make releasetar".
 
 v1.9 Sat 21 Nov 14:18:13 GMT 2026
 - Merge gmt2local.h into tcpslice.h.

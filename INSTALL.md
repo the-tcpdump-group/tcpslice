@@ -56,6 +56,7 @@ instrument-functions.c - instrumentation of functions
 lbl/os-*.h	- os dependent defines and prototypes (currently none)
 missing/*	- replacements for missing library functions (currently none)
 mkdep		- construct Makefile dependency list
+releasetar.txt	- the expected listing of a release tarball
 search.c	- fast savefile search routines
 seek-tell.c	- fseek64() and ftell64() routines
 sessions.c	- session tracking routines
